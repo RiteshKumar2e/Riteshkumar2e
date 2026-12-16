@@ -4,8 +4,8 @@ from datetime import datetime
 def make_specific_commits():
     # Specific dates with 4 commits each
     dates = [
-        "2026-11-17",
-        "2026-11-18"
+        "2026-12-15",
+        "2026-12-16"
     ]
 
     for date_str in dates:
