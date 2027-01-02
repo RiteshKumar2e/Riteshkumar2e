@@ -73,9 +73,13 @@
 
 <a name="build-log"></a>
 
-![Build log — recent launches, repos by language and headline stats](./assets/build-log.svg?v=2)
+![Build log 2027 — newest projects, repos by language and headline stats](./assets/build-log-2027.svg?v=1)
 
-<p align="center"><kbd><a href="https://github.com/RiteshKumar2e/TRIAD-Det">TRIAD-Det ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/GRIEVANCE">GRIEVANCE ↗</a></kbd> &nbsp;<kbd><a href="https://gurukul-ai.vercel.app">GURUKUL AI ↗</a></kbd> &nbsp;<kbd><a href="https://q7m2vx.vercel.app">Wind Forecast Monitor ↗</a></kbd> &nbsp;<kbd><a href="https://digital-dark-spot-tau.vercel.app">Digital Dark Spot ↗</a></kbd> &nbsp;<kbd><a href="https://vistara-x.vercel.app">VISTARA-X ↗</a></kbd></p>
+<p align="center"><kbd><a href="https://github.com/RiteshKumar2e/THE-OTHER-SIDE">THE OTHER SIDE ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/JOB-HUNTING-ENGINE">JobHunt ↗</a></kbd></p>
+
+![Build log 2026 — newest projects, repos by language and headline stats](./assets/build-log-2026.svg?v=1)
+
+<p align="center"><kbd><a href="https://github.com/RiteshKumar2e/TWIGGY-GENIE">Twiggy Genie ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/GRIDPLAN">GRIDPLAN ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/PARTLINK">PARTLINK ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/SIGHTLINE">SIGHTLINE ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/Rover">Rover ↗</a></kbd> &nbsp;<kbd><a href="https://github.com/RiteshKumar2e/SteelSense-BiLSTM">SteelSense-BiLSTM ↗</a></kbd></p>
 
 <a name="workflow"></a>
 
@@ -94,7 +98,6 @@
     />
   </a>
 </p>
-
 
 <p align="center">
   <img src="./assets/space-shooter.gif" alt="Space shooter game generated from my contribution graph" />
